@@ -24,7 +24,7 @@ Removing an entry only stops future installs. Manage updates in Omarchy.
 mise bootstrap plugins apply
 mise bootstrap packages apply --manager omarchy-theme --dry-run
 mise bootstrap packages apply --manager omarchy-theme
-mise bootstrap packages status --manager omarchy-theme
+mise bootstrap packages status | grep omarchy-theme
 omarchy theme list
 ```
 
