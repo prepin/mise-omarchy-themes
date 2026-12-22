@@ -1,0 +1,4 @@
+[package-manager]
+requires = ["omarchy", "bash", "git", "python3", "mktemp", "mv", "rm", "mkdir"]
+supports_version_pins = false
+os = ["linux"]

@@ -1,0 +1,6 @@
+[bootstrap.plugins]
+omarchy-theme = "https://github.com/prepin/mise-omarchy-themes#v0.1.0"
+
+[bootstrap.packages]
+"omarchy-theme:lotr=https://github.com/omacom/omarchy-lotr-theme.git" = "latest"
+"omarchy-theme:narnia=https://github.com/bjarneo/omarchy-narnia-theme.git" = "latest"
